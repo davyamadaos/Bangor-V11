@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-03T11:58:18.320Z",
-  "epaLevel": 98.964,
-  "estimatedLevel": 98.964,
-  "gaugeLevel": -0.79,
+  "updated": "2026-12-04T07:45:49.694Z",
+  "epaLevel": 98.967,
+  "estimatedLevel": 98.967,
+  "gaugeLevel": -0.75,
   "ageHours": 0,
   "rate": 0,
   "forecast": {
     "1h": {
-      "level": 98.964
+      "level": 98.967
     },
     "3h": {
-      "level": 98.964
+      "level": 98.967
     },
     "6h": {
-      "level": 98.964
+      "level": 98.967
     }
   },
   "series": [
     {
-      "time": "2026-12-03T11:58:18.320Z",
-      "level": 98.964
+      "time": "2026-12-04T07:45:49.694Z",
+      "level": 98.967
     }
   ]
 }
